@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>VibraiumModChecker</AssemblyName>
+    <RootNamespace>VibraiumModChecker</RootNamespace>
+    <Authors>IL1kePokemon</Authors>
+    <Product>Vibraium Mod Checker</Product>
+    <LangVersion>latest</LangVersion>
+    <!-- Change this to your Gorilla Tag install folder -->
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="netstandard"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\netstandard.dll</HintPath></Reference>
+    <Reference Include="BepInEx"><HintPath>$(GameDir)\BepInEx\core\BepInEx.dll</HintPath></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\UnityEngine.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\UnityEngine.CoreModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\UnityEngine.AudioModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath></Reference>
+    <Reference Include="PhotonUnityNetworking"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\PhotonUnityNetworking.dll</HintPath></Reference>
+    <Reference Include="PhotonRealtime"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\PhotonRealtime.dll</HintPath></Reference>
+    <Reference Include="Photon3Unity3D"><HintPath>$(GameDir)\Gorilla Tag_Data\Managed\Photon3Unity3D.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>
